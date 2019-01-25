@@ -16,6 +16,6 @@ For the most part, reviewing unit tests is very straight forward: Travis will cl
 
 ## Fidelity tests
 
-Somewhat unique to `<model-viewer>` is the inclusion of so-called fidelity tests in CI builds. These builds test the similarity of `<model-viewer>`'s representation of models to other reference viewers such as iOS Quick Look and Filament.
+Somewhat unique to `<model-viewer>` is the inclusion of fidelity tests in CI builds. These builds test the similarity of `<model-viewer>`'s representation of models to other reference viewers such as iOS Quick Look and Filament.
 
 There is a high likelihood that any proposed change to rendering will cause the fidelity test to announce a change in the relative consistency of `<model-viewer>` to other renderers. Improvements in consistency are good and are worth noting / applauding. Regressions in consistency should be scrutinized by a reviewer to ensure that there were no critical rendering bugs introduced in the change. All changes will be noted in the CI build, but regressions that exceed 10% relative to the last stable release will be alerted with greater urgency.
