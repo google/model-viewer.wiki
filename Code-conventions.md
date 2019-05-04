@@ -116,9 +116,9 @@ If there are external documents or resources that will help a reader further inv
 
 With a few exceptions, all source code should contain the appropriate license header at the top. Please ensure that the current year is used when adding a license header to a new source file!
 
-For JavaScript/TypeScript/CSS, the license header looks like this:
-
 ### JavaScript/TypeScript/CSS license header
+
+For JavaScript/TypeScript/CSS, the license header looks like this:
 
 ```javascript
 /*
