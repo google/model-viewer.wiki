@@ -118,6 +118,8 @@ With a few exceptions, all source code should contain the appropriate license he
 
 For JavaScript/TypeScript/CSS, the license header looks like this:
 
+### JavaScript/TypeScript/CSS license header
+
 ```javascript
 /*
  * Copyright 2019 Google Inc. All Rights Reserved.
@@ -134,6 +136,8 @@ For JavaScript/TypeScript/CSS, the license header looks like this:
  * limitations under the License.
  */
 ```
+
+### HTML license header
 
 For HTML, the license header should look like this:
 
@@ -155,6 +159,8 @@ For HTML, the license header should look like this:
  */
 -->
 ```
+
+### Shell license header
 
 For shell scripts, the license header should look like this:
 
