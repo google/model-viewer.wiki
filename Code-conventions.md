@@ -65,6 +65,47 @@ export class CoolClass {
 }
 ```
 
+## Documentation & comments
+
+We assume that code will be read many more times than it is written or modified, and we optimize for legibility.
+
+**Always** add documentation to your code in the form of comments for:
+
+ * New public API (as defined in the section above)
+ * Recording future changes that should be made in part of the code
+ * Any code that pertains to quirky behavior across browsers, GPUs etc.
+ * Code whose purpose may not be dead obvious to a casual reader
+
+### Notes
+
+If you consider yourself a knowledgeable person in the domain of some potentially confusing part of the code, leave a "note" for future readers that contains your Github username or other well-known personal identifier. For example:
+
+```javascript
+// NOTE(cdata): This code be crazy for reasons
+```
+
+### Todos
+
+If any code that is proposed requires known future work, the following steps should always be taken:
+
+ 1. File an issue to describe the future work
+ 2. Leave a "todo" comment near the code
+
+A "todo" comment should always reference the number of the issue that has been filed. For example:
+
+```javascript
+// TODO(#123): Convert this whole library to Rust ASAP
+```
+
+### External references
+
+If there are external documents or resources that will help a reader further investigate the topic of the comment, add an `@see` JSDoc annotation:
+
+```javascript
+// Unicorns are beautiful
+// @see http://cornify.com
+```
+
 ## License headers
 
 With a few exceptions, all source code should contain the appropriate license header at the top. Please ensure that the current year is used when adding a license header to a new source file!
