@@ -27,7 +27,7 @@ Write tests.
 
 If you added more code than you removed, you probably should have also written at least one test.
 
-If you fixed a bug, you **definitely* should have also written at least one test.
+If you fixed a bug, you **definitely** should have also written at least one test.
 
 If you removed tests, you probably should have written new tests to replace them.
 
