@@ -23,11 +23,15 @@ API in `<model-viewer>` has three meaningful access levels:
  * private: strictly internal to the class, mixin or module that implements it
  * protected/shared: accessible by subclasses, importing modules and tests
 
+### Public API
+
 Public API is API that fits any of the following criteria:
 
  * It is a statically assigned export of a module
  * It is considered public API according to the [LitElement documentation](https://lit-element.polymer-project.org/api/index.html)
  * It is a bare property defined on a class or object, and not considered private/protected API according to the [LitElement documentation](https://lit-element.polymer-project.org/api/index.html)
+
+### Private API
 
 Private API must:
 
@@ -47,6 +51,8 @@ export class CoolClass {
   }
 }
 ```
+
+### Protected/shared API
 
 For protected/shared API, all of the rules for private API apply *except*:
 
