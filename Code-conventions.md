@@ -13,6 +13,14 @@ Please ensure that you have your local environment set up to take full advantage
 
 There are some code conventions that are project-specific and not yet enforced with tools, or not easily enforced with tools. To the extent possible, we would like to enforce all conventions with tools, but until we can we will document them here for every contributor's reference.
 
+## General
+
+ - All new library code should be authored in TypeScript
+   - If you do work on a JavaScript file, please consider helping us by converting it to TypeScript as you go!
+ - Always use `const`/`let` when declaring variables; prefer `const` where possible
+ - Local modules must always be imported with bare path specifiers, including their `.js` extension
+ - External modules (e.g., those installed with `npm`) must always be imported with name specifiers
+
 ## API access
 
 Standard JavaScript has no first-class mechanism for scoping API access. So, to the extent that it is ever done, it is always enforced as a convention. This section documents our project's convention.
