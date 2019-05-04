@@ -1,3 +1,5 @@
+# Tooling-enforced conventions
+
 `<model-viewer>` strives to be consistent with commonly accepted code conventions and formatting best practices. To this end, we have documented many of our conventions as tooling configuration. Currently, we use the following tools to enforce some formating and style rules:
 
  - `clang-format`
