@@ -23,15 +23,13 @@ There are some code conventions that are project-specific and not yet enforced w
 
 ## Tests
 
-Write tests.
+You should write tests related to any change where:
 
-If you added more code than you removed, you probably should have also written at least one test.
+ * More code was added than was removed (usually)
+ * Other tests were removed (usually)
+ * A bug was fixed (**always**)
 
-If you fixed a bug, you **definitely** should have also written at least one test.
-
-If you removed tests, you probably should have written new tests to replace them.
-
-If you did not add tests in a change, please include a comprehensive explanation for why no new tests were required.
+If you did not add new tests in a change, please include a comprehensive explanation for why no new tests were required!
 
 ## API access
 
