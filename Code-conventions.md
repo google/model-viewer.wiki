@@ -21,6 +21,18 @@ There are some code conventions that are project-specific and not yet enforced w
  - Local modules must always be imported with bare path specifiers, including their `.js` extension
  - External modules (e.g., those installed with `npm`) must always be imported with name specifiers
 
+## Tests
+
+Write tests.
+
+If you added more code than you removed, you probably should have also written at least one test.
+
+If you fixed a bug, you **definitely* should have also written at least one test.
+
+If you removed tests, you probably should have written new tests to replace them.
+
+If you did not add tests in a change, please include a comprehensive explanation for why no new tests were required.
+
 ## API access
 
 Standard JavaScript has no first-class mechanism for scoping API access. So, to the extent that it is ever done, it is always enforced as a convention. This section documents our project's convention.
