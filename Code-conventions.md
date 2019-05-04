@@ -3,7 +3,7 @@
  - `clang-format`
  - `tsc` (the TypeScript compiler)
 
-We are also looking into adding `tslint` to this list.
+We are also looking into adding `tslint` to this list. If you know of tools that we can use to automate checks anything that is considered conventional, please let us know! We are eager to document as much of our conventions as possible with tools.
 
 Please ensure that you have your local environment set up to take full advantage of the tools above! Many of us use plugins (in Vim and VSCode) to auto-run these tools as we are developing. There is a good chance that your editor of choice has such plug-ins available as well.
 
