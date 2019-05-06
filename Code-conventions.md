@@ -51,6 +51,8 @@ API in `<model-viewer>` has three meaningful access levels:
  * private: strictly internal to the class, mixin or module that implements it
  * protected/shared: accessible by subclasses, importing modules and tests
 
+Some of our code predates these conventions. Particularly, Three.js "components" that have not been converted to TypeScript may not adhere to a reliable distinction between different levels of API access. Any APIs that have been converted to TypeScript are implicitly public unless declared otherwise.
+
 ### Public API
 
 Public API is API that fits any of the following criteria:
