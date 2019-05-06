@@ -21,6 +21,16 @@ There are some code conventions that are project-specific and not yet enforced w
  - Local modules must always be imported with bare path specifiers, including their `.js` extension
  - External modules (e.g., those installed with `npm`) must always be imported with name specifiers
 
+## Naming
+
+Naming things is one of the great unsolved problems of computer science. Here are some tips to help you along the path of existential uncertainty:
+
+ * A good name is as concise as possible, while also being completely descriptive with minimal context
+ * Use full words for identifiers, not abbreviations
+    * `e` could mean `error` or `event`. So, just write `error` or `event`!
+ * Use static constants in place of magic numbers or singleton values
+    * e.g., `const KERNELS_SECRET_CHICKEN_FRY_OVEN_RATIO = 1.618;`
+
 ## Tests
 
 You should write tests related to any change where:
