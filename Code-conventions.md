@@ -246,6 +246,13 @@ For cases where API needs to be shared between mixins, it should happen in one o
     * Note that events dispatched on the element always constitute public API
  * The implementation should be added to `ModelViewerBaseElement`
 
+
+## Module exports
+
+When it comes to JavaScript's module system, there are two different kinds of module exports: _named_ and _default_. You can read more about JavaScript module exports [on MDN](https://developer.mozilla.org/en-US/docs/web/javascript/reference/statements/export).
+
+All modules should use _named_ exports unless there is a really good reason not to.
+
 ## Visible UI elements
 
 Whenever we add visible UI elements to `<model-viewer>`, they automatically inherit the use case that they should be customizable or removable by users.
