@@ -151,7 +151,7 @@ With a few exceptions, all source code should contain the appropriate license he
 For JavaScript/TypeScript/CSS, the license header looks like this:
 
 ```javascript
-/*
+/* @license
  * Copyright 2019 Google Inc. All Rights Reserved.
  * Licensed under the Apache License, Version 2.0 (the 'License');
  * you may not use this file except in compliance with the License.
@@ -173,7 +173,7 @@ For HTML, the license header should look like this:
 
 ```html
 <!--
-/*
+/* @license
  * Copyright 2019 Google Inc. All Rights Reserved.
  * Licensed under the Apache License, Version 2.0 (the 'License');
  * you may not use this file except in compliance with the License.
